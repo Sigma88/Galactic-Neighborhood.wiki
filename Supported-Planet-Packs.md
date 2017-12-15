@@ -5,7 +5,7 @@
 <th>Star&nbsp;Name</th>
 <th>Real&nbsp;Life<br>Counterpart</th>
 <th align="center">Spectral<br>Type</th>
-<th align="center" colspan="3">Stats<br><sub><sup><b>Radius, Mass, Temperature</b></sup></sub></th>
+<th align="center" colspan="3">Stats<br><sub><sup><b>Radius, Mass, Temp</b></sup></sub></th>
 <th align="center">Download</th>
 </tr>
 </thead>
