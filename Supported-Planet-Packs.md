@@ -4,7 +4,7 @@
 <th>Planet&nbsp;Pack</th>
 <th>Star&nbsp;Name</th>
 <th>Real&nbsp;Life&nbsp;Counterpart</th>
-<th align="center">Spectral&nbsp;Type</th>
+<th align="center">Spectral Type</th>
 <th align="center">Mass</th>
 <th align="center">Radius</th>
 <th align="center">Temperature</th>
