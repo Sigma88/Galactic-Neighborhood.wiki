@@ -194,8 +194,8 @@
 <a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">η UMa</a>
 </td>
 <td align="center">B3 V</td>
-<td rowspan="3"><b><sub><sup>1</sup></sub></b></td>
-<td rowspan="3"><b><sub><sup>1</sup></sub></b></td>
+<td rowspan="3"><b><sub><sup>0.125</sup></sub></b></td>
+<td rowspan="3"><b><sub><sup>0.125</sup></sub></b></td>
 <td rowspan="3"><b><sub><sup>5772</sup></sub></b></td>
 </tr>
 <tr></tr>
