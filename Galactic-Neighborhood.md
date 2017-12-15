@@ -1,5 +1,3 @@
-# Galactic Neighborhood
-
 **Galactic Neighborhood** (**GN**) is a mod for KSP that recreates a small portion of a galaxy and adds multiple star systems.
 
 **GN** also allows to load multiple planet packs that usually cannot be installed together.
