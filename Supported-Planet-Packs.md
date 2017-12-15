@@ -5,7 +5,7 @@
 <th>Star&nbsp;Name</th>
 <th>Real&nbsp;Life<br>Counterpart</th>
 <th align="center">Spectral<br>Type</th>
-<th align="center">Stats</th>
+<th align="center" colspan="3">Stats<br><sub><sup><b>Radius, Mass, Temperature</b></sup></sub></th>
 <th align="center">Download</th>
 </tr>
 </thead>
@@ -194,6 +194,9 @@
 <a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">η UMa</a>
 </td>
 <td align="center">B3 V</td>
+<td rowspan="3"><b><sub><sup>1 R<sub>⊙</sub></sup></sub></b></td>
+<td rowspan="3"><b><sub><sup>1 M<sub>⊙</sub></sup></sub></b></td>
+<td rowspan="3"><b><sub><sup>5772 K</sup></sub></b></td>
 </tr>
 <tr></tr>
 <tr>
