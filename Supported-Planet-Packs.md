@@ -21,6 +21,9 @@
 </td>
 <td align="center">L5</td>
 <td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/1596/%28Almost%29%20Real%20Solar%20System/download/1.2.1">v1.2.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
