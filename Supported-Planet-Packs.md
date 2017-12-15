@@ -3,8 +3,8 @@
 <tr>
 <th>Planet&nbsp;Pack</th>
 <th>Star&nbsp;Name</th>
-<th>Real&nbsp;Life&nbsp;Counterpart</th>
-<th align="center">Spectral Type</th>
+<th>Real&nbsp;Life<br>Counterpart</th>
+<th align="center">Spectral<br>Type</th>
 <th align="center">Mass</th>
 <th align="center">Radius</th>
 <th align="center">Temperature</th>
@@ -19,7 +19,7 @@
 </td>
 <td>Schedon</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Zeta_Delphini#Zeta_Delphini_B">Zeta Delphini B</a>
+<a href="https://en.wikipedia.org/wiki/Zeta_Delphini#Zeta_Delphini_B">ζ Del B</a>
 </td>
 <td align="center">L5</td>
 </tr>
@@ -29,7 +29,7 @@
 </td>
 <td>Alternis</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/54_Piscium">54 Piscium A</a>
+<a href="https://en.wikipedia.org/wiki/54_Piscium">54 Psc A</a>
 </td>
 <td align="center">K0 V</td>
 </tr>
@@ -39,7 +39,7 @@
 </td>
 <td>Osmis</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Pi3_Orionis">Pi<sup>3</sup> Orionis</a>
+<a href="https://en.wikipedia.org/wiki/Pi3_Orionis">π<sup>3</sup> Ori</a>
 </td>
 <td align="center">F6 V</td>
 </tr>
@@ -49,7 +49,7 @@
 </td>
 <td rowspan="3">Tyfon</td>
 <td rowspan="3">
-<a href="https://en.wikipedia.org/wiki/Delta_Circini">Delta Circini Aa</a>
+<a href="https://en.wikipedia.org/wiki/Delta_Circini">δ Cir Aa</a>
 </td>
 <td align="center" rowspan="3">O8 IV</td>
 </tr>
@@ -65,7 +65,7 @@
 </td>
 <td>Blotch</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Gliese_581">Gliese 581</a>
+<a href="https://en.wikipedia.org/wiki/Gliese_581">HIP 74995</a>
 </td>
 <td align="center">M3 V</td>
 </tr>
@@ -75,7 +75,7 @@
 </td>
 <td>Lapiun</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Regulus#System">Alpha Leonis A</a>
+<a href="https://en.wikipedia.org/wiki/Regulus#System">α Leo A</a>
 </td>
 <td align="center">B7 V</td>
 </tr>
@@ -85,7 +85,7 @@
 </td>
 <td>Lasna</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/HD_98649">HD 98649</a>
+<a href="https://en.wikipedia.org/wiki/HD_98649">HIP 55409</a>
 </td>
 <td align="center">G4 V</td>
 </tr>
@@ -103,7 +103,7 @@
 <tr>
 <td>Grannus</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Lacaille_8760">AX Microscopii</a>
+<a href="https://en.wikipedia.org/wiki/Lacaille_8760">AX Mic</a>
 </td>
 <td align="center">M0 V</td>
 </tr>
@@ -113,7 +113,7 @@
 </td>
 <td>Azure</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Epsilon_Canis_Majoris">Epsilon Canis Majoris</a>
+<a href="https://en.wikipedia.org/wiki/Epsilon_Canis_Majoris">ε CMa</a>
 </td>
 <td align="center">B2 II</td>
 </tr>
@@ -123,7 +123,7 @@
 </td>
 <td>Eol</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Altair">Alpha Aquilae</a>
+<a href="https://en.wikipedia.org/wiki/Altair">α Aql</a>
 </td>
 <td align="center">A7 V</td>
 </tr>
@@ -133,7 +133,7 @@
 </td>
 <td>Alexandris</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Lalande_21185">Lalande 21185</a>
+<a href="https://en.wikipedia.org/wiki/Lalande_21185">HIP 54035</a>
 </td>
 <td align="center">M2 V</td>
 </tr>
@@ -143,7 +143,7 @@
 </td>
 <td>Kerbol</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Gamma_Serpentis">Gamma Serpentis</a>
+<a href="https://en.wikipedia.org/wiki/Gamma_Serpentis">γ Ser</a>
 </td>
 <td align="center">G2 V</td>
 </tr>
@@ -153,7 +153,7 @@
 </td>
 <td>Keridani</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/OGLE-2005-BLG-169L">OGLE-2005-BLG-169L</a>
+<a href="https://en.wikipedia.org/wiki/OGLE-2005-BLG-169L">BLG-169L</a>
 </td>
 <td align="center">K8 V</td>
 </tr>
@@ -163,7 +163,7 @@
 </td>
 <td>Horizon</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Mu_Columbae">Mu Columbae</a>
+<a href="https://en.wikipedia.org/wiki/Mu_Columbae">μ Col</a>
 </td>
 <td align="center">O9.5 V</td>
 </tr>
@@ -173,7 +173,7 @@
 </td>
 <td>Cercani</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/61_Cygni#61_Cygni_A">61 Cygni A</a>
+<a href="https://en.wikipedia.org/wiki/61_Cygni#61_Cygni_A">61 Cyg A</a>
 </td>
 <td align="center">K5 V</td>
 </tr>
@@ -193,7 +193,7 @@
 </td>
 <td>Umbra</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">Eta Ursae Majoris</a>
+<a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">η UMa</a>
 </td>
 <td align="center">B3 V</td>
 </tr>
@@ -201,7 +201,7 @@
 <tr>
 <td>Lux</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Tau_Ceti">Tau Ceti</a>
+<a href="https://en.wikipedia.org/wiki/Tau_Ceti">τ Cet</a>
 </td>
 <td align="center">G8.5 V</td>
 </tr>
@@ -225,7 +225,7 @@
 </td>
 <td>Hyperdon</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Sirius#Sirius_B">Alpha Canis Majoris B</a>
+<a href="https://en.wikipedia.org/wiki/Sirius#Sirius_B">α CMa B</a>
 </td>
 <td align="center">A2 VII</td>
 </tr>
@@ -235,7 +235,7 @@
 </td>
 <td>Paribo</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Fomalhaut">Alpha Piscis Austrini</a>
+<a href="https://en.wikipedia.org/wiki/Fomalhaut">α PsA</a>
 </td>
 <td align="center">A3 V</td>
 </tr>
@@ -245,7 +245,7 @@
 </td>
 <td>Sloof</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Arcturus">Alpha Boötis</a>
+<a href="https://en.wikipedia.org/wiki/Arcturus">α Boo</a>
 </td>
 <td align="center">K0 III</td>
 </tr>
@@ -275,7 +275,7 @@
 </td>
 <td>Daneel</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Epsilon_Eridani">Epsilon Eridani</a>
+<a href="https://en.wikipedia.org/wiki/Epsilon_Eridani">ε Eri</a>
 </td>
 <td align="center">K2 V</td>
 </tr>
@@ -295,7 +295,7 @@
 </td>
 <td>Snu</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Kapteyn%27s_Star">VZ Pictoris</a>
+<a href="https://en.wikipedia.org/wiki/Kapteyn%27s_Star">VZ Pic</a>
 </td>
 <td align="center">M1 VI</td>
 </tr>
