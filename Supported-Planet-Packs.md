@@ -242,7 +242,7 @@
 <a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">η UMa</a>
 </td>
 <td align="center">B3 V</td>
-<td align="center">
+<td align="center" rowspan="3">
 <u><a href="https://github.com/Sigma88/Sigma-PluronKhato/releases/download/v1.3.0/Sigma-PluronKhato.v1.3.0.zip">v1.3.0</a></u>
 </td>
 </tr>
@@ -283,6 +283,9 @@
 <a href="https://en.wikipedia.org/wiki/Sirius#Sirius_B">α CMa B</a>
 </td>
 <td align="center">A2 VII</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/RhatsPack/RhatsPackContinued.v0.1.zip">v0.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -293,6 +296,9 @@
 <a href="https://en.wikipedia.org/wiki/Fomalhaut">α PsA</a>
 </td>
 <td align="center">A3 V</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/224/Saru%20Planet%20Pack/download/0.1">v0.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -303,6 +309,9 @@
 <a href="https://en.wikipedia.org/wiki/Arcturus">α Boo</a>
 </td>
 <td align="center">K0 III</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/238/Sentar%20Expansion/download/1.0">v1.0</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -313,6 +322,9 @@
 <a href="https://en.wikipedia.org/wiki/Red_giant#The_Sun_as_a_red_giant">RGS</a>
 </td>
 <td align="center">M2 III</td>
+<td align="center">
+<u><a href="https://www.dropbox.com/s/tz180e1op8wwb9q/SUS_08.zip?dl=1">v0.8</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -323,6 +335,9 @@
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center">G2 V</td>
+<td align="center">
+<u><a></a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -333,6 +348,9 @@
 <a href="https://en.wikipedia.org/wiki/Epsilon_Eridani">ε Eri</a>
 </td>
 <td align="center">K2 V</td>
+<td align="center">
+<u><a href="https://www.dropbox.com/s/5h83l1yo6enr9t7/Sylandro%27s%20Planet%20Warehouse%20Version%201.zip?dl=1">v2.0.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -343,6 +361,9 @@
 <a href="https://en.wikipedia.org/wiki/Teide_1">Teide 1</a>
 </td>
 <td align="center">M8</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/TransKeptunian/Trans-Keptunian.v0.5.zip">v0.5</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -353,6 +374,9 @@
 <a href="https://en.wikipedia.org/wiki/Kapteyn%27s_Star">VZ Pic</a>
 </td>
 <td align="center">M1 VI</td>
+<td align="center">
+<u><a href="https://github.com/KillAshley/UL/releases/download/v0.5.3/UL.zip">v0.5.3</a></u>
+</td>
 </tr>
 </tbody>
 </table>
