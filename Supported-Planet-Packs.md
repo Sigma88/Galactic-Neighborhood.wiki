@@ -20,7 +20,6 @@
 <a href="https://en.wikipedia.org/wiki/Zeta_Delphini#Zeta_Delphini_B">ζ Del B</a>
 </td>
 <td align="center">L5</td>
-<td>0.12 R<sub>⊙</sub><br>0.0525 M<sub>⊙</sub><br>1550 K</td>
 <td align="center">
 <u><a href="https://spacedock.info/mod/1596/%28Almost%29%20Real%20Solar%20System/download/1.2.1">v1.2.1</a></u>
 </td>
@@ -34,7 +33,6 @@
 <a href="https://en.wikipedia.org/wiki/54_Piscium">54 Psc A</a>
 </td>
 <td align="center">K0 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -45,7 +43,6 @@
 <a href="https://en.wikipedia.org/wiki/Pi3_Orionis">π<sup>3</sup> Ori</a>
 </td>
 <td align="center">F6 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -73,7 +70,6 @@
 <a href="https://en.wikipedia.org/wiki/Gliese_581">HIP 74995</a>
 </td>
 <td align="center">M3 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -84,7 +80,6 @@
 <a href="https://en.wikipedia.org/wiki/Regulus#System">α Leo A</a>
 </td>
 <td align="center">B7 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -95,7 +90,6 @@
 <a href="https://en.wikipedia.org/wiki/HD_98649">HIP 55409</a>
 </td>
 <td align="center">G4 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td rowspan="3">
@@ -106,7 +100,6 @@
 <a href="https://en.wikipedia.org/wiki/HIP_14810">HIP 14810</a>
 </td>
 <td align="center">G5 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr></tr>
 <tr>
@@ -115,7 +108,6 @@
 <a href="https://en.wikipedia.org/wiki/Lacaille_8760">AX Mic</a>
 </td>
 <td align="center">M0 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -126,7 +118,6 @@
 <a href="https://en.wikipedia.org/wiki/Epsilon_Canis_Majoris">ε CMa</a>
 </td>
 <td align="center">B2 II</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -137,7 +128,6 @@
 <a href="https://en.wikipedia.org/wiki/Altair">α Aql</a>
 </td>
 <td align="center">A7 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -148,7 +138,6 @@
 <a href="https://en.wikipedia.org/wiki/Lalande_21185">HIP 54035</a>
 </td>
 <td align="center">M2 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -159,7 +148,6 @@
 <a href="https://en.wikipedia.org/wiki/Gamma_Serpentis">γ Ser</a>
 </td>
 <td align="center">G2 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -170,7 +158,6 @@
 <a href="https://en.wikipedia.org/wiki/OGLE-2005-BLG-169L">BLG-169L</a>
 </td>
 <td align="center">K8 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -181,7 +168,6 @@
 <a href="https://en.wikipedia.org/wiki/Mu_Columbae">μ Col</a>
 </td>
 <td align="center">O9.5 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -192,7 +178,6 @@
 <a href="https://en.wikipedia.org/wiki/61_Cygni#61_Cygni_A">61 Cyg A</a>
 </td>
 <td align="center">K5 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -214,7 +199,6 @@
 <a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">η UMa</a>
 </td>
 <td align="center">B3 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr></tr>
 <tr>
@@ -223,7 +207,6 @@
 <a href="https://en.wikipedia.org/wiki/Tau_Ceti">τ Cet</a>
 </td>
 <td align="center">G8.5 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -249,7 +232,6 @@
 <a href="https://en.wikipedia.org/wiki/Sirius#Sirius_B">α CMa B</a>
 </td>
 <td align="center">A2 VII</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -260,7 +242,6 @@
 <a href="https://en.wikipedia.org/wiki/Fomalhaut">α PsA</a>
 </td>
 <td align="center">A3 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -271,7 +252,6 @@
 <a href="https://en.wikipedia.org/wiki/Arcturus">α Boo</a>
 </td>
 <td align="center">K0 III</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -282,7 +262,6 @@
 <a href="https://en.wikipedia.org/wiki/Red_giant#The_Sun_as_a_red_giant">RGS</a>
 </td>
 <td align="center">M2 III</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -293,7 +272,6 @@
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center">G2 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -304,7 +282,6 @@
 <a href="https://en.wikipedia.org/wiki/Epsilon_Eridani">ε Eri</a>
 </td>
 <td align="center">K2 V</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -315,7 +292,6 @@
 <a href="https://en.wikipedia.org/wiki/Teide_1">Teide 1</a>
 </td>
 <td align="center">M8</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td>
@@ -326,7 +302,6 @@
 <a href="https://en.wikipedia.org/wiki/Kapteyn%27s_Star">VZ Pic</a>
 </td>
 <td align="center">M1 VI</td>
-<td><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 </tbody>
 </table>
