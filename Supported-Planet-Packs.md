@@ -20,7 +20,7 @@
 <a href="https://en.wikipedia.org/wiki/Zeta_Delphini#Zeta_Delphini_B">ζ Del B</a>
 </td>
 <td align="center">L5</td>
-<td>0.589 R<sub>⊙<br></sub>0.589 M<sub>⊙<br></sub>5772 K</td>
+<td>0.589 R<sub>⊙</sub><br>0.589 M<sub>⊙</sub><br>5772 K</td>
 <td align="center">
 <u><a href="https://spacedock.info/mod/1596/%28Almost%29%20Real%20Solar%20System/download/1.2.1">v1.2.1</a></u>
 </td>
