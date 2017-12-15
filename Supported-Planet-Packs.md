@@ -5,7 +5,6 @@
 <th>Star&nbsp;Name</th>
 <th>Real&nbsp;Life<br>Counterpart</th>
 <th align="center">Spectral<br>Type</th>
-<th align="center">Stats</th>
 <th align="center">Download</th>
 </tr>
 </thead>
@@ -53,7 +52,6 @@
 <a href="https://en.wikipedia.org/wiki/Delta_Circini">δ Cir Aa</a>
 </td>
 <td align="center" rowspan="3">O8 IV</td>
-<td rowspan="3"><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr></tr>
 <tr>
@@ -188,7 +186,6 @@
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center">G2 V</td>
-<td><b><sub><sup>0.512 R<sub>⊙<br></sub>0.718 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr>
 <td rowspan="3">
@@ -216,7 +213,6 @@
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center" rowspan="3">G2 V</td>
-<td rowspan="3"><b><sub><sup>1 R<sub>⊙<br></sub>1 M<sub>⊙<br></sub>5772 K</sup></sub></b></td>
 </tr>
 <tr></tr>
 <tr>
