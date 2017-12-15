@@ -164,6 +164,9 @@
 <a href="https://en.wikipedia.org/wiki/Lalande_21185">HIP 54035</a>
 </td>
 <td align="center">M2 V</td>
+<td align="center">
+<u><a href="https://www.curseforge.com/kerbal/ksp-mods/kopernicus-kerbol-origins-stockalike-gas-planet/download/2395021/file">v1.2.2</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -174,6 +177,9 @@
 <a href="https://en.wikipedia.org/wiki/Gamma_Serpentis">γ Ser</a>
 </td>
 <td align="center">G2 V</td>
+<td align="center">
+<u><a href="https://github.com/KillAshley/KPlus/releases/download/1.1/KPlus_v1.1.zip">v1.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -184,6 +190,9 @@
 <a href="https://en.wikipedia.org/wiki/OGLE-2005-BLG-169L">BLG-169L</a>
 </td>
 <td align="center">K8 V</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/Keridani/KeridaniContinued.v0.1.zip">v0.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -194,6 +203,9 @@
 <a href="https://en.wikipedia.org/wiki/Mu_Columbae">μ Col</a>
 </td>
 <td align="center">O9.5 V</td>
+<td align="center">
+<u><a href="https://github.com/KillAshley/New_Horizons/releases/download/2.0.1/New_Horizons.zip">v2.0.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -204,6 +216,9 @@
 <a href="https://en.wikipedia.org/wiki/61_Cygni#61_Cygni_A">61 Cyg A</a>
 </td>
 <td align="center">K5 V</td>
+<td align="center">
+<u><a href="https://drive.google.com/open?id=1jI2xbqm-sQis3N91UwkIdajf9QPfQD__">v0.1.2</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -214,6 +229,9 @@
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center">G2 V</td>
+<td align="center">
+<u><a href="https://github.com/Galileo88/OPM_Galileo/releases/download/1.2.4/OPM_Galileo.v1.2.4.zip">v1.2.4</a></u>
+</td>
 </tr>
 <tr>
 <td rowspan="3">
@@ -224,6 +242,9 @@
 <a href="https://en.wikipedia.org/wiki/Eta_Ursae_Majoris">η UMa</a>
 </td>
 <td align="center">B3 V</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/Sigma-PluronKhato/releases/download/v1.3.0/Sigma-PluronKhato.v1.3.0.zip">v1.3.0</a></u>
+</td>
 </tr>
 <tr></tr>
 <tr>
@@ -241,11 +262,17 @@
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center" rowspan="3">G2 V</td>
+<td align="center">
+<u><a href="https://github.com/KSP-RO/RealSolarSystem/releases/download/v12.0.0/RealSolarSystem_v12.0.zip">v12.0</a></u>
+</td>
 </tr>
 <tr></tr>
 <tr>
 <td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/139492-0/">RSSExpanded</a>&nbsp;*</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/685/Real%20Solar%20System%20Expanded/download/0.14.0">v0.14.0</a></u>
+</td>
 </tr>
 <tr>
 <td>
