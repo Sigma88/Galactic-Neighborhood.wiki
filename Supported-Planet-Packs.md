@@ -1,17 +1,21 @@
 <table>
 <thead>
 <tr>
-<th>Planet Pack</th>
-<th>Star Name</th>
-<th>Real Life Counterpart</th>
-<th align="center">Spectral Type</th>
+<th>Planet&nbsp;Pack</th>
+<th>Star&nbsp;Name</th>
+<th>Real&nbsp;Life&nbsp;Counterpart</th>
+<th align="center">Spectral&nbsp;Type</th>
+<th align="center">Mass</th>
+<th align="center">Radius</th>
+<th align="center">Temperature</th>
+<th align="center">Download</th>
 </tr>
 </thead>
 <tbody>
 <tr></tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost) Real Solar System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real&nbsp;Solar&nbsp;System</a>
 </td>
 <td>Schedon</td>
 <td>
@@ -21,7 +25,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis Kerbol Rekerjiggered</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis&nbsp;Kerbol&nbsp;Rekerjiggered</a>
 </td>
 <td>Alternis</td>
 <td>
@@ -257,7 +261,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>&nbsp;<sub><sup>(The small version)</sup></sub>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>
 </td>
 <td>Sol</td>
 <td>
