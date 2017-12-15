@@ -3,7 +3,7 @@
 <tr>
 <th>Planet&nbsp;Pack</th>
 <th>Star&nbsp;Name</th>
-<th>Real&nbsp;Life&nbsp;Counterpart</th>
+<th>Real&nbsp;Life<br>Counterpart</th>
 <th align="center">Spectral<br>Type</th>
 <th align="center">Download</th>
 </tr>
