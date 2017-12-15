@@ -15,7 +15,7 @@
 <tr></tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real&nbsp;Solar&nbsp;System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real<br>Solar&nbsp;System</a>
 </td>
 <td>Schedon</td>
 <td>
@@ -25,7 +25,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis&nbsp;Kerbol&nbsp;Rekerjiggered</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis&nbsp;Kerbol<br>Rekerjiggered</a>
 </td>
 <td>Alternis</td>
 <td>
@@ -91,7 +91,7 @@
 </tr>
 <tr>
 <td rowspan="3">
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/152136--/">Galileo Planet Pack</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/152136--/">Galileo's<br>Planet Pack</a>
 </td>
 <td>Ciro</td>
 <td>
@@ -109,7 +109,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/155740-0/">Gameslinx's Planet Overhaul</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/155740-0/">Gameslinx's<br>Planet Overhaul</a>
 </td>
 <td>Azure</td>
 <td>
@@ -169,13 +169,13 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/115917-0/">Other_Worlds</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/115917-0/">Other_Worlds_Reboot</a>
 </td>
 <td>Cercani</td>
 <td>
-<a href="https://en.wikipedia.org/wiki/Eta_Cassiopeiae#Eta_Cassiopeiae_B">Eta Cassiopeiae B</a>
+<a href="https://en.wikipedia.org/wiki/61_Cygni#61_Cygni_A">61 Cygni A</a>
 </td>
-<td align="center">K7 V</td>
+<td align="center">K5 V</td>
 </tr>
 <tr>
 <td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/60733--/">Sido's Urania Planet Pack</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/60733--/">Sido's Urania<br>Planet Pack</a>
 </td>
 <td>Sido</td>
 <td>
@@ -261,7 +261,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike<br>Solar System</a>
 </td>
 <td>Sol</td>
 <td>
@@ -271,7 +271,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/119275--/">Sylandro's Planet Warehouse</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/119275--/">Sylandro's<br>Planet Warehouse</a>
 </td>
 <td>Daneel</td>
 <td>
@@ -301,3 +301,6 @@
 </tr>
 </tbody>
 </table>
+<br>
+
+\* Requires [Sigma Dimensions](https://github.com/Sigma88/Sigma-Dimensions/releases/latest)
