@@ -3,7 +3,7 @@
 <tr>
 <th>Planet&nbsp;Pack</th>
 <th>Star&nbsp;Name</th>
-<th>Real&nbsp;Life<br>Counterpart</th>
+<th>Real&nbsp;Life&nbsp;Counterpart</th>
 <th align="center">Spectral<br>Type</th>
 <th align="center">Download</th>
 </tr>
@@ -12,7 +12,7 @@
 <tr></tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real<br>Solar&nbsp;System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real&nbsp;Solar&nbsp;System</a>
 </td>
 <td>Schedon</td>
 <td>
@@ -25,7 +25,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis&nbsp;Kerbol<br>Rekerjiggered</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis&nbsp;Kerbol&nbsp;Rekerjiggered</a>
 </td>
 <td>Alternis</td>
 <td>
@@ -91,7 +91,7 @@
 </tr>
 <tr>
 <td rowspan="3">
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/152136--/">Galileo's<br>Planet Pack</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/152136--/">Galileo's Planet Pack</a>
 </td>
 <td>Ciro</td>
 <td>
@@ -109,7 +109,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/155740-0/">Gameslinx's<br>Planet Overhaul</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/155740-0/">Gameslinx's Planet Overhaul</a>
 </td>
 <td>Azure</td>
 <td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/60733--/">Sido's Urania<br>Planet Pack</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/60733--/">Sido's Urania Planet Pack</a>
 </td>
 <td>Sido</td>
 <td>
@@ -261,7 +261,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike<br>Solar System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>
 </td>
 <td>Sol</td>
 <td>
@@ -271,7 +271,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/119275--/">Sylandro's<br>Planet Warehouse</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/119275--/">Sylandro's Planet Warehouse</a>
 </td>
 <td>Daneel</td>
 <td>
