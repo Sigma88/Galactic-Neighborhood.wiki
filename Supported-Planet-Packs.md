@@ -32,6 +32,9 @@
 <a href="https://en.wikipedia.org/wiki/54_Piscium">54 Psc A</a>
 </td>
 <td align="center">K0 V</td>
+<td align="center">
+<u><a href="https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/releases/download/2.2/AlternisKerbolRekerjiggered2.2.0.zip">v2.2.0</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -42,6 +45,9 @@
 <a href="https://en.wikipedia.org/wiki/Pi3_Orionis">π<sup>3</sup> Ori</a>
 </td>
 <td align="center">F6 V</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/528/Planet%20Arkas%20Development%20Edition/download/4.0">v4.0</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -52,11 +58,17 @@
 <a href="https://en.wikipedia.org/wiki/Delta_Circini">δ Cir Aa</a>
 </td>
 <td align="center" rowspan="3">O8 IV</td>
+<td align="center">
+<u><a href="https://github.com/MrChumley/Asclepius/releases/download/v3.0/AsclepiusV3-0.zip">v3.0</a></u>
+</td>
 </tr>
 <tr></tr>
 <tr>
 <td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/119202--/">Kronkus</a>
+</td>
+<td align="center">
+<u><a href="https://github.com/MrChumley/Kronkus/releases/download/V1.3.4/KronkusV1-3-4.zip">v1.3.4</a></u>
 </td>
 </tr>
 <tr>
@@ -68,6 +80,9 @@
 <a href="https://en.wikipedia.org/wiki/Gliese_581">HIP 74995</a>
 </td>
 <td align="center">M3 V</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/BorisSystem/BorisSystem.v0.5.zip">v0.5</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -78,6 +93,9 @@
 <a href="https://en.wikipedia.org/wiki/Regulus#System">α Leo A</a>
 </td>
 <td align="center">B7 V</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/ChaniPack/ChaniPackContinued.v0.1.zip">v0.1</a></u>
+</td>
 </tr>
 <tr>
 <td>
@@ -88,6 +106,9 @@
 <a href="https://en.wikipedia.org/wiki/HD_98649">HIP 55409</a>
 </td>
 <td align="center">G4 V</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/436/Farlo%20Planetary%20Pack/download/v0.1.2">v0.1.2</a></u>
+</td>
 </tr>
 <tr>
 <td rowspan="3">
@@ -98,6 +119,9 @@
 <a href="https://en.wikipedia.org/wiki/HIP_14810">HIP 14810</a>
 </td>
 <td align="center">G5 V</td>
+<td align="center" rowspan="3">
+<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.5.88/Galileos.Planet.Pack.1.5.88.zip">v1.5.88</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/3.0.0/GPP_Textures-3.0.0.zip">textures</a></u>
+</td>
 </tr>
 <tr></tr>
 <tr>
@@ -108,14 +132,15 @@
 <td align="center">M0 V</td>
 </tr>
 <tr>
-<td>
+<td><strike>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/155740-0/">Gameslinx's Planet Overhaul</a>
 </td>
-<td>Azure</td>
-<td>
+<td><strike>Azure</td>
+<td><strike>
 <a href="https://en.wikipedia.org/wiki/Epsilon_Canis_Majoris">ε CMa</a>
 </td>
-<td align="center">B2 II</td>
+<td align="center"><strike>B2 II</td>
+<td align="center">none</td>
 </tr>
 <tr>
 <td>
@@ -126,6 +151,9 @@
 <a href="https://en.wikipedia.org/wiki/Altair">α Aql</a>
 </td>
 <td align="center">A7 V</td>
+<td align="center">
+<u><a href="https://www.curseforge.com/kerbal/ksp-mods/jungis-planet-pack/download/2264905/file">v1.0.4</a></u>
+</td>
 </tr>
 <tr>
 <td>
