@@ -1,6 +1,6 @@
 ## All Stars
 
-| | |Hypergiants|Supergiants|Bright giants|Giants|Subgiants|Dwarfs|Subdwarfs|White Dwarfs|
+| | |Hyper giants|Super giants|Bright giants|Giants|Sub giants|Dwarfs|Sub dwarfs|White dwarfs|
 |---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |<b><sub><sup>TOTAL</sup></sub><br>44&nbsp;</b>| |0|1|1|3|3|31|1|4|
 | | |**0**|**I**|**II**|**III**|**IV**|**V**|**VI**|**VII**|**
@@ -19,7 +19,7 @@
 
 ## Just Planet Packs
 
-| | |Hypergiants|Supergiants|Bright giants|Giants|Subgiants|Dwarfs|Subdwarfs|White Dwarfs|
+| | |Hyper giants|Super giants|Bright giants|Giants|Sub giants|Dwarfs|Sub dwarfs|White dwarfs|
 |---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |<b><sub><sup>TOTAL</sup></sub><br>29&nbsp;</b>| |0|0|1|3|2|21|1|1|
 | | |**0**|**I**|**II**|**III**|**IV**|**V**|**VI**|**VII**|**
