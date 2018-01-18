@@ -1,5 +1,9 @@
-**Galactic Neighborhood** (**GN**) is a mod for KSP that recreates a small portion of a galaxy and adds multiple star systems.
+# Galactic Neighborhood
 
-**GN** also allows to load multiple planet packs that usually cannot be installed together.
+**A mod by: [Sigma88](https://github.com/Sigma88/)**
 
-Each supported planet pack is loaded in orbit around a custom star which is created if the pack is installed.
+**Contributors:** [GregroxMun](https://github.com/GregroxMun/), [KillAshley](https://github.com/KillAshley/)
+
+## [How To Install](https://github.com/Sigma88/Galactic-Neighborhood/wiki/How-To-Install)
+
+## [Supported Planet Packs](https://github.com/Sigma88/Galactic-Neighborhood/wiki/Supported-Planet-Packs)
