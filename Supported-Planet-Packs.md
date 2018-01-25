@@ -33,7 +33,7 @@
 </td>
 <td align="center">K0 V</td>
 <td align="center">
-<u><a href="https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/releases/download/2.2/AlternisKerbolRekerjiggered2.2.0.zip">v2.2.0</a></u>
+<u><a href="https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/releases/download/2.3.0/AlternisKerbolRekerjiggered2.3.0.4.zip">v2.3.0.4</a></u>
 </td>
 </tr>
 <tr>
