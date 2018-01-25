@@ -165,7 +165,7 @@
 </td>
 <td align="center">M2 V</td>
 <td align="center">
-<u><a href="https://www.curseforge.com/kerbal/ksp-mods/kopernicus-kerbol-origins-stockalike-gas-planet/download/2395021/file">v1.2.2</a></u>
+<u><a href="https://www.curseforge.com/kerbal/ksp-mods/kopernicus-kerbol-origins-stockalike-gas-planet/download/2395021/file">v0.4.6.5</a></u>
 </td>
 </tr>
 <tr>
