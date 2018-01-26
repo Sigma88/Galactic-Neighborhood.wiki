@@ -120,7 +120,7 @@
 </td>
 <td align="center">G5 V</td>
 <td align="center" rowspan="3">
-<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.5.88/Galileos.Planet.Pack.1.5.88.zip">v1.5.88</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/3.0.0/GPP_Textures-3.0.0.zip">textures</a></u>
+<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.6.0.1/Galileos-Planet-Pack-1.6.0.1.zip">v1.5.88</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/4.0.0/GPP_Textures-4.0.0.zip">textures</a></u>
 </td>
 </tr>
 <tr></tr>
