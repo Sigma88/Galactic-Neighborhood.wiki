@@ -120,7 +120,7 @@
 </td>
 <td align="center">G5 V</td>
 <td align="center" rowspan="3">
-<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.6.0.1/Galileos-Planet-Pack-1.6.0.1.zip">v1.5.88</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/4.0.0/GPP_Textures-4.0.0.zip">textures</a></u>
+<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.6.0.1/Galileos-Planet-Pack-1.6.0.1.zip">v1.6.0.1</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/4.0.0/GPP_Textures-4.0.0.zip">textures</a></u>
 </td>
 </tr>
 <tr></tr>
@@ -165,7 +165,7 @@
 </td>
 <td align="center">M2 V</td>
 <td align="center">
-<u><a href="https://www.curseforge.com/kerbal/ksp-mods/kopernicus-kerbol-origins-stockalike-gas-planet/download/2395021/file">v0.4.6.5</a></u>
+<u><a href="https://spacedock.info/mod/682/Kerbol%20Origins/download/v.0.4.7.5">v0.4.7.5</a></u>
 </td>
 </tr>
 <tr>
