@@ -387,7 +387,7 @@
 </td>
 <td align="center">M1 VI</td>
 <td align="center">
-<u><a href="https://github.com/KillAshley/UL/releases/download/v0.5.3/UL.zip">v0.5.3</a></u>
+<u><a href="https://github.com/KillAshley/UL/releases/download/v0.5.4/UL.zip">v0.5.4</a></u>
 </td>
 </tr>
 </tbody>
