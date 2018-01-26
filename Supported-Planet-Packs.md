@@ -194,6 +194,18 @@
 <u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/Keridani/KeridaniContinued.v0.1.zip">v0.1</a></u>
 </td>
 </tr>
+<td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/160140--/">Kolyphemus</a>
+</td>
+<td>Avtur</td>
+<td>
+<a href="https://en.wikipedia.org/wiki/Wolf_359">CN Leo</a>
+</td>
+<td align="center">M6.5 V</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/1353/Kolyphemus%20System/download/Beta1">vBeta1</a></u>
+</td>
+</tr>
 <tr>
 <td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/102776--/">New Horizons</a>
