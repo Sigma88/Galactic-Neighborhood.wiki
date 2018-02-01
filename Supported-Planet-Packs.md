@@ -355,7 +355,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>&nbsp;*
 </td>
 <td>Sol</td>
 <td>
@@ -364,6 +364,19 @@
 <td align="center">G2 V</td>
 <td align="center">
 <u><a></a></u>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/158178--/">Suthe Planet Overhaul</a>
+</td>
+<td>Suthe</td>
+<td>
+<a href="https://en.wikipedia.org/wiki/AD_Leonis">AD Leo</a>
+</td>
+<td align="center">M3.5 V</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/1275/Suthe%20Solar%20System%20Overhaul%20Mod/download/1.9.4">v1.9.4</a></u>
 </td>
 </tr>
 <tr>
