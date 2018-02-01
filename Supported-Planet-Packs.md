@@ -86,19 +86,6 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/63556-0/&amp;do=findComment&amp;comment=3097997">Boris System</a>
-</td>
-<td>Blotch</td>
-<td>
-<a href="https://en.wikipedia.org/wiki/Gliese_581">HIP 74995</a>
-</td>
-<td align="center">M3 V</td>
-<td align="center">
-<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/BorisSystem/BorisSystem.v0.5.zip">v0.5</a></u>
-</td>
-</tr>
-<tr>
-<td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/164477--/">Before&nbsp;Kerbin</a>
 </td>
 <td>Novus</td>
@@ -108,6 +95,19 @@
 <td align="center">M3 V</td>
 <td align="center">
 <u><a href="https://spacedock.info/mod/1495/Before%20Kerbin%20Planet%20Pack%20-%202%20Billion%20Years%20Ago/download/1.1a">v1.1a</a></u>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/63556-0/&amp;do=findComment&amp;comment=3097997">Boris System</a>
+</td>
+<td>Blotch</td>
+<td>
+<a href="https://en.wikipedia.org/wiki/Gliese_581">HIP 74995</a>
+</td>
+<td align="center">M3 V</td>
+<td align="center">
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/BorisSystem/BorisSystem.v0.5.zip">v0.5</a></u>
 </td>
 </tr>
 <tr>
