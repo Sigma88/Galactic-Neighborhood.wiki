@@ -12,7 +12,7 @@
 <tr></tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real&nbsp;Solar&nbsp;System</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/167867--/">(Almost)&nbsp;Real&nbsp;Solar&nbsp;System</a>&nbsp;*
 </td>
 <td>Schedon</td>
 <td>
