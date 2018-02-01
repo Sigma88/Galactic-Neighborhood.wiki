@@ -132,15 +132,17 @@
 <td align="center">M0 V</td>
 </tr>
 <tr>
-<td><strike>
+<td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/155740-0/">Gameslinx's Planet Overhaul</a>
 </td>
-<td><strike>Azure</td>
-<td><strike>
+<td>Azure</td>
+<td>
 <a href="https://en.wikipedia.org/wiki/Epsilon_Canis_Majoris">ε CMa</a>
 </td>
-<td align="center"><strike>B2 II</td>
-<td align="center">none</td>
+<td align="center">B2 II</td>
+<td align="center">
+<a href="https://spacedock.info/mod/1247/Gameslinx%27s%20Planet%20Overhaul%20%28Stockalike%20Planet%20Pack%29/download/3.0.2">v3.0.2</a>
+</td>
 </tr>
 <tr>
 <td>
