@@ -158,7 +158,6 @@
 </td>
 </tr>
 <tr>
-<tr>
 <td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/123992--/">Jungis Planet Pack</a>
 </td>
