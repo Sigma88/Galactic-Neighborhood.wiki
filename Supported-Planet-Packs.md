@@ -178,9 +178,9 @@
 <td>
 <a href="https://en.wikipedia.org/wiki/Gliese_649">HIP 83043</a>
 </td>
-<td align="center">L5</td>
+<td align="center">M1.5 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1596/%28Almost%29%20Real%20Solar%20System/download/1.2.1">v1.2.1</a></u>
+<u><a href="https://github.com/OhioBob/Grannus-Expansion-Pack/releases/download/0.8.0.0/GrannusExpansionPack_0.8.0.0.zip">v0.8.0.0</a></u>
 </td>
 </tr>
 <tr>
