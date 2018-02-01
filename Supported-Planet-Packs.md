@@ -25,6 +25,19 @@
 </tr>
 <tr>
 <td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/166605--/">After&nbsp;Kerbin</a>
+</td>
+<td>Arkel</td>
+<td>
+<a href="https://arxiv.org/pdf/0801.4031.pdf#Helium_Burning_Sun">HBS</a>
+</td>
+<td align="center">K1 III</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/1549/After%20Kerbin%20Planet%20Mod/download/1.1.1">v1.1.1</a></u>
+</td>
+</tr>
+<tr>
+<td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/120246--/">Alternis&nbsp;Kerbol&nbsp;Rekerjiggered</a>
 </td>
 <td>Alternis</td>
@@ -82,6 +95,19 @@
 <td align="center">M3 V</td>
 <td align="center">
 <u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/BorisSystem/BorisSystem.v0.5.zip">v0.5</a></u>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/164477--/">Before&nbsp;Kerbin</a>
+</td>
+<td>Novus</td>
+<td>
+<a href="https://en.wikipedia.org/wiki/Sun#Early_Life_Sun">ELS</a>
+</td>
+<td align="center">M3 V</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/1495/Before%20Kerbin%20Planet%20Pack%20-%202%20Billion%20Years%20Ago/download/1.1a">v1.1a</a></u>
 </td>
 </tr>
 <tr>
