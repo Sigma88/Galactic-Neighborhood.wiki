@@ -146,6 +146,20 @@
 </tr>
 <tr>
 <td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/169664--/">Grannus Expansion Pack</a>
+</td>
+<td>Mogounus</td>
+<td>
+<a href="https://en.wikipedia.org/wiki/Gliese_649">HIP 83043</a>
+</td>
+<td align="center">L5</td>
+<td align="center">
+<u><a href="https://spacedock.info/mod/1596/%28Almost%29%20Real%20Solar%20System/download/1.2.1">v1.2.1</a></u>
+</td>
+</tr>
+<tr>
+<tr>
+<td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/123992--/">Jungis Planet Pack</a>
 </td>
 <td>Eol</td>
