@@ -1,5 +1,6 @@
 ## Installing Galactic Neighborhood
 
+- Firstly make sure you install Kopernicus
 - If you have an older version of GN, delete the folder `GameData/GalacticNeighborhood`
 - Download the latest GN version [here](https://github.com/Sigma88/Galactic-Neighborhood/releases/latest)
 - Extract the folder `GameData/GalacticNeighborhood` from the archive into your `GameData` folder
