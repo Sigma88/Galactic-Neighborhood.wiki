@@ -1,14 +1,14 @@
 ## Installing Galactic Neighborhood
 
-- Firstly make sure you install Kopernicus
+- Firstly make sure you install [Kopernicus 1.3.1-3](https://github.com/Kopernicus/Kopernicus/releases/tag/release-1.3.1-3)
 - If you have an older version of GN, delete the folder `GameData/GalacticNeighborhood`
-- Download the latest GN version [here](https://github.com/Sigma88/Galactic-Neighborhood/releases/latest)
+- Download GN v0.4.7 [here](https://github.com/Sigma88/Galactic-Neighborhood/releases/tag/v0.4.7)
 - Extract the folder `GameData/GalacticNeighborhood` from the archive into your `GameData` folder
 
 ## Installing GNAutoInstaller
 
 - If you have an older version of GNAutoInstaller, delete the folder `GameData/GNAutoInstaller`
-- Download the latest GNAutoinstaller version [here](https://github.com/Sigma88/Galactic-Neighborhood/releases/latest)
+- Download GNAutoinstaller [here](https://github.com/Sigma88/Galactic-Neighborhood/releases/tag/v0.4.7)
 - Extract the folder `GameData/GNAutoInstaller` from the archive into your `GameData` folder
 
 ## Installing Supported Planet Packs (using GNAutoInstaller)
