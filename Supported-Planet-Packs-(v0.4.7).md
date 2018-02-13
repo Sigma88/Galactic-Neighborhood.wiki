@@ -350,7 +350,7 @@
 </td>
 <td align="center">A3 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/224/Saru%20Planet%20Pack/download/0.1">v0.1</a></u>
+<u><a href="https://github.com/Sigma88/GN-PlanetPacks/releases/download/Saru/Saru_Planet_Pack-0.1.zip">v0.1</a></u>
 </td>
 </tr>
 <tr>
