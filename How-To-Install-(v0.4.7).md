@@ -8,7 +8,7 @@
 ## Installing GNAutoInstaller
 
 - If you have an older version of GNAutoInstaller, delete the folder `GameData/GNAutoInstaller`
-- Download GNAutoinstaller [here](https://github.com/Sigma88/Galactic-Neighborhood/releases/tag/v0.4.7)
+- Download [GNAutoinstaller](https://github.com/Sigma88/Galactic-Neighborhood/releases/tag/v0.4.7)
 - Extract the folder `GameData/GNAutoInstaller` from the archive into your `GameData` folder
 
 ## Installing Supported Planet Packs (using GNAutoInstaller)
