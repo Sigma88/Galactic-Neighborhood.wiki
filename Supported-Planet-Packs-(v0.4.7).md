@@ -389,7 +389,7 @@
 </td>
 <td align="center">G2 V</td>
 <td align="center">
-<u><a></a></u>
+<u><a href="https://github.com/Sigma88/Stockalike/wiki/How-To-Install-(v0.5.5)">v0.5.5</a></u>
 </td>
 </tr>
 <tr>
