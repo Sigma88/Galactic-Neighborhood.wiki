@@ -16,7 +16,7 @@
 - Make sure you install GN and GNAutoInstaller first
 - Check which version of each planet pack is supported [here](https://github.com/Sigma88/Galactic-Neighborhood/wiki/Supported-Planet-Packs-(v0.4.7))
 - Download the pack you want, make sure you DO NOT change the name of the archive
-- Go to your KSP install and enter the `PluginData` folder
+- Go to your KSP install and enter the `PluginData` folder (create it if it's missing)
 - Create a new folder called `GalacticNeighborhood`
 - Move the still compressed archive of the planet pack into this folder
 - Run KSP
