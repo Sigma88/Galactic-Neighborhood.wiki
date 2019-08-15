@@ -1,5 +1,6 @@
 ## Installing Galactic Neighborhood
 
+- Start with a clean KSP 1.3.1 install
 - Firstly make sure you install [Kopernicus 1.3.1-3](https://github.com/Kopernicus/Kopernicus/releases/tag/release-1.3.1-3)
 - If you have an older version of GN, delete the folder `GameData/GalacticNeighborhood`
 - Download [GN v0.4.7](https://github.com/Sigma88/Galactic-Neighborhood/releases/tag/v0.4.7)
