@@ -20,7 +20,7 @@
 </td>
 <td align="center">L5</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1596/%28Almost%29%20Real%20Solar%20System/download/1.2.1">v1.2.1</a></u>
+<u><a href="https://spacedock.info/content/WillThe84th_2631/Almost_Real_Solar_System/Almost_Real_Solar_System-1.2.3.zip">v1.2.3</a></u>
 </td>
 </tr>
 <tr>
@@ -33,7 +33,7 @@
 </td>
 <td align="center">K1 III</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1549/After%20Kerbin%20Planet%20Mod/download/1.1.1">v1.1.1</a></u>
+<u><a href="https://spacedock.info/content/Gameslinx_10298/After_Kerbin_Planet_Mod/After_Kerbin_Planet_Mod-1.3.0.zip">v1.3.0</a></u>
 </td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 </td>
 <td align="center">K0 V</td>
 <td align="center">
-<u><a href="https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/releases/download/2.3.0/AlternisKerbolRekerjiggered2.3.0.4.zip">v2.3.0.4</a></u>
+<u><a href="https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/releases/download/2.5.0/AlternisKerbolRekerjiggered2.5.0.zip">v2.5.0</a></u>
 </td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 </td>
 <td align="center">F6 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/528/Planet%20Arkas%20Development%20Edition/download/4.0">v4.0</a></u>
+<u><a href="https://spacedock.info/content/The_White_Guardian_1757/Planet_Arkas_Development_Edition/Planet_Arkas_Development_Edition-4.0.zip">v4.0</a></u>
 </td>
 </tr>
 <tr>
@@ -72,7 +72,7 @@
 </td>
 <td align="center" rowspan="3">O8 IV</td>
 <td align="center">
-<u><a href="https://github.com/MrChumley/Asclepius/releases/download/v3.0/AsclepiusV3-0.zip">v3.0</a></u>
+<u><a href="https://github.com/MrChumley/Asclepius/releases/download/v5.0/AsclepiusV5-0.zip">v5.0</a></u>
 </td>
 </tr>
 <tr></tr>
@@ -81,7 +81,7 @@
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/119202--/">Kronkus</a>
 </td>
 <td align="center">
-<u><a href="https://github.com/MrChumley/Kronkus/releases/download/V1.3.4/KronkusV1-3-4.zip">v1.3.4</a></u>
+<u><a href="https://github.com/MrChumley/Kronkus/releases/download/v1.5/KronkusV1-5.zip">v1.5</a></u>
 </td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 </td>
 <td align="center">M3 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1495/Before%20Kerbin%20Planet%20Pack%20-%202%20Billion%20Years%20Ago/download/1.1a">v1.1a</a></u>
+<u><a href="https://spacedock.info/content/Gameslinx_10298/Before_Kerbin_Planet_Pack_-_2_Billion_Years_Ago/Before_Kerbin_Planet_Pack_-_2_Billion_Years_Ago-1.2.zip">v1.2</a></u>
 </td>
 </tr>
 <tr>
@@ -133,7 +133,7 @@
 </td>
 <td align="center">G4 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/436/Farlo%20Planetary%20Pack/download/v0.1.2">v0.1.2</a></u>
+<u><a href="https://spacedock.info/content/PVP_PlayerPro_2193/Farlo_Planetary_Pack/Farlo_Planetary_Pack-v0.1.2.zip">v0.1.2</a></u>
 </td>
 </tr>
 <tr>
@@ -146,7 +146,7 @@
 </td>
 <td align="center">G5 V</td>
 <td align="center" rowspan="3">
-<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.6.0.1/Galileos-Planet-Pack-1.6.0.1.zip">v1.6.0.1</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/4.0.0/GPP_Textures-4.0.0.zip">textures</a></u>
+<u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/1.6.3.1/Galileos-Planet-Pack-1.6.3.1.zip">v1.6.3.1</a></u><br>+<br><u><a href="https://github.com/Galileo88/Galileos-Planet-Pack/releases/download/4.2.1/GPP_Textures-4.2.1.zip">textures</a></u>
 </td>
 </tr>
 <tr></tr>
@@ -167,7 +167,7 @@
 </td>
 <td align="center">B2 II</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1247/Gameslinx%27s%20Planet%20Overhaul%20%28Stockalike%20Planet%20Pack%29/download/3.0.2">v3.0.2</a></u>
+<u><a href="https://github.com/Gameslinx/Gameslinx-Planet-Overhaul/releases/download/3.4.0/Gameslinx.s.Planet.Overhaul.3.4.zip">v3.4</a></u>
 </td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 </td>
 <td align="center">M1.5 V</td>
 <td align="center">
-<u><a href="https://github.com/OhioBob/Grannus-Expansion-Pack/releases/download/0.8.0.0/GrannusExpansionPack_0.8.0.0.zip">v0.8.0.0</a></u>
+<u><a href="https://github.com/OhioBob/Grannus-Expansion-Pack/releases/download/1.0.1.5/GrannusExpansionPack_1.0.1.5.zip">v1.0.1.5</a></u>
 </td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 </td>
 <td align="center">A7 V</td>
 <td align="center">
-<u><a href="https://www.curseforge.com/kerbal/ksp-mods/jungis-planet-pack/download/2264905/file">v1.0.4</a></u>
+<u><a href="https://media.forgecdn.net/files/2264/905/Jungis+Planet+Pack.zip">v1.0.4</a></u>
 </td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 </td>
 <td align="center">M2 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/682/Kerbol%20Origins/download/v.0.4.7.5">v0.4.7.5</a></u>
+<u><a href="https://spacedock.info/content/Amarius1_262/Kerbol_Origins/Kerbol_Origins-v.0.4.9.zip">v0.4.9</a></u>
 </td>
 </tr>
 <tr>
@@ -244,7 +244,7 @@
 </td>
 <td align="center">M6.5 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1353/Kolyphemus%20System/download/Beta1">vBeta1</a></u>
+<u><a href="https://spacedock.info/content/The_Galactic_Illuminati_11167/Kolyphemus_System/Kolyphemus_System-Beta1.zip">vBeta1</a></u>
 </td>
 </tr>
 <tr>
@@ -262,7 +262,7 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/115917-0/">Other_Worlds_Reboot</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/164146-0/">Other_Worlds_Reboot</a>
 </td>
 <td>Cercani</td>
 <td>
@@ -270,12 +270,12 @@
 </td>
 <td align="center">K5 V</td>
 <td align="center">
-<u><a href="https://drive.google.com/uc?export=download&id=1PZTEOwiLIo3PJi-5E6xpqIosF-twfG_R">v0.2</a></u>
+<u><a href="https://github.com/pkmniako/Other_Worlds-Reboot/releases/download/v0.5/Other.Worlds.Reboot.0.5.zip">v0.5</a></u> + <u><a href="https://github.com/Galileo88/Community-Terrain-Texture-Pack/releases/download/1.0.4/CTTP.v1.0.4.zip">CTTP</a></u>
 </td>
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/165854--/">Outer Planets Mod</a>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/184789--/">Outer Planets Mod</a>
 </td>
 <td>Helios</td>
 <td>
@@ -283,12 +283,12 @@
 </td>
 <td align="center">G2 V</td>
 <td align="center">
-<u><a href="https://github.com/Galileo88/OPM_Galileo/releases/download/1.2.4/OPM_Galileo.v1.2.4.zip">v1.2.4</a></u>
+<u><a href="https://github.com/Poodmund/Outer-Planets-Mod/releases/download/2.2.5/Outer_Planets_Mod-2.2.5.zip">v2.2.5</a></u>
 </td>
 </tr>
 <tr>
 <td rowspan="3">
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/122296--/">PluronKhato</a>
+<a href="https://github.com/Sigma88/Sigma-PluronKhato/">PluronKhato</a>
 </td>
 <td>Umbra</td>
 <td>
@@ -309,22 +309,26 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/50471--/">Real Solar System</a>&nbsp;*</td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/177216--/">Real Solar System</a>&nbsp;*</td>
 <td rowspan="3">Sol</td>
 <td rowspan="3">
 <a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
 </td>
 <td align="center" rowspan="3">G2 V</td>
 <td align="center">
-<u><a href="https://github.com/KSP-RO/RealSolarSystem/releases/download/v12.0.0/RealSolarSystem_v12.0.zip">v12.0</a></u>
+<u><a href="https://github.com/KSP-RO/RealSolarSystem/releases/download/v16.2/RealSolarSystem_v16.2.zip">v12.0</a></u> + <u><a href="https://github.com/KSP-RO/RSS-Textures/releases/tag/v13.1">textures</a></u>
 </td>
 </tr>
 <tr></tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/139492-0/">RSSExpanded</a>&nbsp;*</td>
+<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/184530-0/">RealExpansion</a>&nbsp;*</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/685/Real%20Solar%20System%20Expanded/download/0.14.0">v0.14.0</a></u>
+<sub><sup><b>
+<u><a href="https://doc-00-8k-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/diuu3t8bkhb6fio7q81not5mh5b3pake/1565877600000/11240560661983712168/*/1VeXLLvWlQZvqfix1bRqI8kLy-nY-4OF8?e=download">Asteroids v1.2</a></u> +
+<u><a href="https://doc-00-8k-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/euj629pthc5ena0m7frd9uqcv9qg969j/1565877600000/11240560661983712168/*/1AXFyUTz68gRf5EfKHwkKKwy8xsVumWED?e=download">Moons v1.1</a></u> +
+<u><a href="https://doc-0k-8k-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/5kf9o7etj0l6fin24erhatqahupp4ifb/1565877600000/11240560661983712168/*/1GIJAZdBg7bO7OELk_48eff9GXP_6YHeD?e=download">TNOs v1.3</a></u>
+</b></sup></sub>
 </td>
 </tr>
 <tr>
@@ -363,7 +367,7 @@
 </td>
 <td align="center">K0 III</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/238/Sentar%20Expansion/download/1.0">v1.0</a></u>
+<u><a href="https://spacedock.info/content/BorisBee_1293/Sentar_Expansion/Sentar_Expansion-1.0.zip">v1.0</a></u>
 </td>
 </tr>
 <tr>
@@ -381,19 +385,6 @@
 </tr>
 <tr>
 <td>
-<a href="https://forum.kerbalspaceprogram.com/index.php?/topic/131405--/">Stock-alike Solar System</a>&nbsp;*
-</td>
-<td>Sol</td>
-<td>
-<a href="https://en.wikipedia.org/wiki/Sun">Sun</a>
-</td>
-<td align="center">G2 V</td>
-<td align="center">
-<u><a href="https://github.com/Sigma88/Stockalike/wiki/How-To-Install-(v0.5.5)">v0.5.5</a></u>
-</td>
-</tr>
-<tr>
-<td>
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/158178--/">Suthe Planet Overhaul</a>
 </td>
 <td>Suthe</td>
@@ -402,7 +393,7 @@
 </td>
 <td align="center">M3.5 V</td>
 <td align="center">
-<u><a href="https://spacedock.info/mod/1275/Suthe%20Solar%20System%20Overhaul%20Mod/download/1.9.4">v1.9.4</a></u>
+<u><a href="https://spacedock.info/content/Tynton_3341/Suthe_Solar_System_Overhaul_Mod/Suthe_Solar_System_Overhaul_Mod-1.9.4.zip">v1.9.4</a></u>
 </td>
 </tr>
 <tr>
